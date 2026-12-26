@@ -1,0 +1,40 @@
+"""pyai-new: нейросетевой движок на C++ с Python-интерфейсом (CPU, GPU через CUDA или OpenCL)."""
+
+from .engine import (
+    VERSION as __version__,
+    Agent,
+    AgentResult,
+    MoE,
+    PyAI,
+    Pricing,
+    PyAIError,
+    PyAIBackendError,
+    ToolError,
+    TransformerBlock,
+    GGUFFile,
+    LlamaModel,
+    load_mnist,
+    load_idx,
+    apitoken,
+    available_backends,
+    available_devices,
+    benchmark_matmul,
+    build_library,
+    chart,
+    create_server,
+    gpu_name,
+    matmul,
+    model_size_bytes,
+    prompt_policy,
+    safe_calc,
+    serve,
+    size_report,
+    main,
+)
+
+__all__ = [
+    "Agent", "AgentResult", "MoE", "TransformerBlock", "GGUFFile", "LlamaModel", "load_mnist", "load_idx", "PyAI", "Pricing", "PyAIError", "PyAIBackendError", "ToolError",
+    "apitoken", "available_backends", "available_devices", "benchmark_matmul", "build_library",
+    "chart", "create_server", "gpu_name", "matmul", "model_size_bytes", "prompt_policy", "safe_calc",
+    "serve", "size_report", "main", "__version__",
+]

@@ -1,0 +1,8 @@
+pyai-new включает формулы из проекта PyTorch (лицензия BSD-3, полный текст в LICENSE_PYTORCH):
+
+- torch/optim/sgd.py: SGD, momentum, Nesterov, weight decay как L2;
+- torch/optim/adam.py: Adam, AMSGrad (amsgrad), коррекция смещения, weight decay как L2;
+- torch/optim/adamw.py: AdamW, decoupled weight decay.
+
+Код PyTorch в пакет не копировался: формулы повторены в C++ (pyai.cpp) и проверены против их
+численной реализации в тестах. Авторство: The PyTorch Authors.
